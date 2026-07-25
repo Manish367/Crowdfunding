@@ -1,0 +1,41 @@
+/* The original template ships a custom "flaticon" icon font that was not part
+   of the saved pages. This maps every flaticon-* class used in the markup to a
+   Font Awesome 6 glyph so the icons still render. */
+
+[class^='flaticon-'],
+[class*=' flaticon-'] {
+  font-family: 'Font Awesome 6 Free' !important;
+  font-weight: 900;
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+.flaticon-heart::before { content: '\f004'; }
+.flaticon-like::before { content: '\f004'; }
+.flaticon-like-1::before { content: '\f004'; }
+.flaticon-right-arrow::before { content: '\f061'; }
+.flaticon-next::before { content: '\f061'; }
+.flaticon-left-arrow-1::before { content: '\f060'; }
+.flaticon-close::before { content: '\f00d'; }
+.flaticon-logout::before { content: '\f2f6'; }
+.flaticon-calendar::before { content: '\f133'; }
+.flaticon-coin-stack::before { content: '\f51e'; }
+.flaticon-coins-1::before { content: '\f51e'; }
+.flaticon-doctor-bag::before { content: '\f469'; }
+.flaticon-email::before { content: '\f0e0'; }
+.flaticon-handshake::before { content: '\f2b5'; font-weight: 400; }
+.flaticon-open-book::before { content: '\f518'; }
+.flaticon-phone-call-1::before { content: '\f095'; }
+.flaticon-pin::before { content: '\f3c5'; }
+.flaticon-placeholder::before { content: '\f3c5'; }
+.flaticon-raw-food::before { content: '\f5d1'; }
+.flaticon-responsibility::before { content: '\f4be'; }
+.flaticon-shield::before { content: '\f3ed'; }
+.flaticon-transformation::before { content: '\f021'; }
+.flaticon-video::before { content: '\f03d'; }
+.flaticon-vr-glasses::before { content: '\f729'; }
+
+/* Preloader is not used in the React app */
+#loading-area { display: none !important; }
