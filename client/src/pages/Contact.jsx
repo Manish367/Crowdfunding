@@ -81,7 +81,7 @@ export default function Contact() {
           <div className="map-iframe style-1">
             <iframe
               title="map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14448.884443175983!2d75.81853095!3d25.128214449999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396f835fcc2a9e43%3A0x69e74069e551d77d!2sRajasthan%20Technical%20University%2C%20Kota!5e0!3m2!1sen!2sin!4v1645506412870!5m2!1sen!2sin"
+              src="https://www.google.com/maps?q=CGC+University+Jhanjeri+Mohali&output=embed"
               style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
